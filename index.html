@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <title>CodeConnect</title>
+</head>
+
+<body>
+    <aside>
+        <img src="./img/Logo.svg" alt="Logo do CodeConnect">
+        <nav>
+            <ul class="lista_links">
+                <li>
+                    <a href="#" class="link_destaque">
+                        Publicar
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="./img/feed.svg" alt="Feed">
+                        Feed
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="./img/account_circle.svg" alt="Perfil">
+                        Perfil
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="./img/info.svg" alt="Sobre nós">
+                        Sobre Nós
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="./img/logout.svg" alt="Sair">
+                        Sair
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main>
+        <section>
+            <div class="container_img">
+                <img src="./img/imagem1.png" alt="" class="main-img">
+            </div>
+            <button class="btn_upload" id="btn-upload">
+                Carregar imagem
+                <img src="./img/upload.svg" alt="upload">
+            </button>
+            <input type="file" id="img-upload" accept="image/png, image/jpeg" hidden>
+            <div class="container_nome_img">
+                <p>image_projeto.png</p>
+                <img src="./img/close.svg" alt="" id="remove-img" class="remove_img">
+            </div>
+        </section>
+        <section>
+            <h2 class="form_titulo">
+                Novo projeto
+            </h2>
+            <form class="form_container">
+                <label for="nome-projeto" class="form-subtitulo">
+                    Nome do Projeto
+                </label>
+                <input type="text" name="nome-projeto" id="nome-projeto" placeholder="Digite o nome do projeto">
+                <label for="descricao-projeto" class="form_subtitulo">
+                    Descrição
+                </label>
+                <textarea rows="5" name="descricao-projeto" id="descricao-projeto" placeholder="Descreva seu projeto"></textarea>
+                <label for="tags-projeto" class="form_subtitulo">
+                    Tags
+                </label>
+                <input type="text" name="tags-projeto" id="tags-projeto" placeholder="">
+                <ul class="form_tags" id="form-tags"></ul>
+                <div class="container_btns">
+                    <button class="form_btn" id="btn-reset">
+                        Descartar <img src="./img/trash.svg" alt="descartar">
+                    </button>
+                    <button class="form_btn form_btn--enviar" id="btn-enviar">
+                        Publicar <img src="./img/upload.svg" alt="publicar">
+                    </button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+
+
+    <script src="scripts.js"></script>
+</body>
+
+</html>
